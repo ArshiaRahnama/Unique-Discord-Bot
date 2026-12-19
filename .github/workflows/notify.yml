@@ -1,0 +1,56 @@
+name: Unique Discord Notify
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # هر ۱۵ دقیقه
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "فقط پیام تست بفرست"
+        type: boolean
+        default: false
+      backfill:
+        description: "ارسال کامل همه‌ی ریپوهای فعلی (یک‌بار، با معرفی و جمع‌بندی)"
+        type: boolean
+        default: false
+      resend:
+        description: "اسم یه ریپو برای ارسال دوباره (اختیاری)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write   # برای ذخیره‌ی state.json
+
+concurrency:
+  group: unique-discord-notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Notify Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_ROLE_ID: ${{ secrets.DISCORD_ROLE_ID }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ORG: UniqueProject-X
+          SITE: https://arshiahub.ir
+          TEST: ${{ inputs.test }}
+          RESEND: ${{ inputs.resend }}
+          BACKFILL: ${{ inputs.backfill }}
+        run: node scripts/notify.mjs
+      - name: Save state
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "unique-bot"
+            git config user.email "unique-bot@users.noreply.github.com"
+            git add state.json
+            git commit -m "chore: update notify state [skip ci]"
+            git push
+          fi

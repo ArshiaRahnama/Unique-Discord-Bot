@@ -1,0 +1,8 @@
+{
+  "unique_inventory": { "desc": "اینونتوری تاکتیکال با رابط NUI برای FiveM و VMP؛ درگ‌اند‌دراپ، صندوق عقب، استش و لباس. سازگار با essentialmode، ESX و QBCore.", "desc_en": "Tactical inventory with an NUI interface for FiveM and VMP: drag and drop, trunk, stash and clothing." },
+  "unique_reports": { "desc": "سیستم گزارش و تیکت بازیکنان برای FiveM/VMP (ESX و QBCore) با رابط Aurora، لاگ فعالیت، هشدار دیسکورد و پشتیبانی فارسی (RTL) و انگلیسی.", "desc_en": "Player report and ticket system for FiveM/VMP with an Aurora interface, activity log and Discord alerts." },
+  "unique_clothe": { "desc": "فروشگاه لباس و کمد مدرن برای FiveM/VMP؛ سازگار با ESX و QBCore، دو‌زبانه، رابط شیشه‌ای و خرید کاملاً سمت سرور.", "desc_en": "Modern clothing store and wardrobe for FiveM/VMP, bilingual, glass UI, server-side purchases." },
+  "unique_skin": { "desc": "منوی شخصی‌سازی ظاهر و کاراکتر با رابط شیشه‌ای برای FiveM/VMP؛ ESX و QBCore، دو‌زبانه با RTL و اسکین‌چنجر داخلی.", "desc_en": "Glass-style appearance and character customization menu with a built-in skin changer." },
+  "unique_vehicleshop": { "desc": "نمایشگاه و اجاره‌ی خودرو برای FiveM/VMP با دوربین مدارگرد، پیش‌نمایش زنده‌ی رنگ، علاقه‌مندی‌ها و تست‌درایو.", "desc_en": "Vehicle showroom and rental with an orbiting camera, live color preview and test drives." },
+  "unique_garage": { "desc": "سیستم گاراژ، پارکینگ و پارکومتر برای FiveM (ESX و QBCore) با پیش‌نمایش سه‌بعدی، انتقال بین گاراژها، جریمه، کلید و ضد‌دوپ سمت سرور.", "desc_en": "Garage, parking and parking-meter system with live 3D preview, transfers, fines, keys and anti-dupe." }
+}
