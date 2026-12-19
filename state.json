@@ -1,0 +1,49 @@
+{
+  "repos": {
+    "Unique_Inventory": {
+      "rel": ""
+    },
+    "Unique_Reports": {
+      "rel": ""
+    },
+    "Unique_Clothe": {
+      "rel": ""
+    },
+    "Unique_Garage": {
+      "rel": ""
+    },
+    "Unique_Vehicleshop": {
+      "rel": ""
+    },
+    "Unique_Skin": {
+      "rel": ""
+    },
+    "Unique_Documents": {
+      "rel": ""
+    },
+    "Unique_Menu": {
+      "rel": ""
+    },
+    "Unique-UI": {
+      "rel": ""
+    },
+    "Unique_Help": {
+      "rel": ""
+    },
+    "Unique_Character": {
+      "rel": ""
+    },
+    "Unique_Scanner": {
+      "rel": ""
+    },
+    "Unique_Banking": {
+      "rel": ""
+    },
+    "Unique_Fixer": {
+      "rel": ""
+    },
+    "Unique_Tools": {
+      "rel": ""
+    }
+  }
+}
