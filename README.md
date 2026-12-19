@@ -35,18 +35,18 @@ The moment a new project goes live on GitHub, it lands in our Discord as a clean
 | 🛡️ **Never spams** | Remembers what it already announced — zero duplicates, rate-limit safe, auto-retry on failure |
 | 🎯 **Role pings** | Optionally mention a Discord role on every drop |
 | 🌍 **Zero hosting** | Runs entirely on GitHub's servers. Free. Always on. |
-| 🪶 **Zero dependencies** | One tiny Node script. Nothing to break. |
+| 🧩 **Zero dependencies** | One tiny Node script. Nothing to break. |
 
 ## 🧬 How it works
 
 ```mermaid
 flowchart LR
-    A[⏱ Every 15 min<br/>GitHub Actions] --> B[🔎 Scan<br/>UniqueProject-X repos]
-    B --> C{Anything new?}
-    C -- no --> D[💤 Done]
-    C -- new repo / release --> E[🎨 Build rich embed]
-    E --> F[💬 Post to Discord]
-    F --> G[💾 Save state.json]
+    A["Every 15 min<br/>GitHub Actions"] --> B["Scan<br/>UniqueProject-X repos"]
+    B --> C{"Anything new?"}
+    C -->|no| D["Done"]
+    C -->|"new repo or release"| E["Build rich embed"]
+    E --> F["Post to Discord"]
+    F --> G["Save state.json"]
 ```
 
 ## 🖼️ What you get in Discord
